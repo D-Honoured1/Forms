@@ -1,0 +1,24 @@
+<!-- views/search.ejs -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+</head>
+<body>
+  <h1><%= title %></h1>
+  <% if (results.length) { %>
+    <ul>
+      <% results.forEach(user => { %>
+        <li>
+          ID: <%= user.id %>,
+          Name: <%= user.firstName %> <%= user.lastName %>,
+          Email: <%= user.email %>
+        </li>
+      <% }); %>
+    </ul>
+  <% } else { %>
+    <p>No users found.</p>
+  <% } %>
+  <a href="/">Back to home</a>
+</body>
+</html>
